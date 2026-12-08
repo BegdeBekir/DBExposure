@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dbexposure"
+version = "1.0.0"
+description = "Find the databases and data stores anyone on the network can open — Redis, MongoDB, Memcached, Elasticsearch / OpenSearch, CouchDB, Cassandra, ClickHouse, InfluxDB, PostgreSQL with trust authentication — plus the ones that talk in clear text, what SQL Server Browser and the Oracle listener give away, and end-of-life or vulnerable versions. Metadata queries only; no password is ever tried."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "database", "redis", "mongodb", "elasticsearch", "postgresql", "mssql", "unauthenticated"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/DBExposure"
+Issues = "https://github.com/BegdeBekir/DBExposure/issues"
+
+[project.scripts]
+dbexposure = "dbexposure.cli:main"
+
+[tool.setuptools]
+packages = ["dbexposure"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
