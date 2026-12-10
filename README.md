@@ -4,6 +4,10 @@
 
 **Find the databases and data stores anyone on the network can open — Redis, MongoDB, Memcached, Elasticsearch / OpenSearch, CouchDB, Cassandra, ClickHouse, InfluxDB, PostgreSQL with trust authentication — plus the ones that talk in clear text, what SQL Server Browser and the Oracle listener give away, and end-of-life or vulnerable versions. Metadata queries only; no password is ever tried.**
 
+![DBExposure — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 One tool for twelve engines, each spoken natively with the standard library: the protocol is picked by port (or
 by the service name from a port scan, or `--engine` for odd ports).
 
